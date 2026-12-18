@@ -6,7 +6,8 @@ PROJECT_REPORT.md
 79613_0.jpg
 79614_0.jpg
 79615_0.jpg
-docs/
+docs/*
+!docs/ui_overview.png
 
 # Build intermediate / debug symbols (keep compiled .bin for OTA/flashing)
 build/*.elf
