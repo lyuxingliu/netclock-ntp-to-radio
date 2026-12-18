@@ -1,0 +1,13 @@
+# Local report, hardware photos, and UI screenshots
+PROJECT_REPORT.md
+79610_0.jpg
+79611_0.jpg
+79612_0.jpg
+79613_0.jpg
+79614_0.jpg
+79615_0.jpg
+docs/
+
+# Build intermediate / debug symbols (keep compiled .bin for OTA/flashing)
+build/*.elf
+build/*.map
